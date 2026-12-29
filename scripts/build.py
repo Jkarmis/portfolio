@@ -36,6 +36,8 @@ PAGES = {
 LINKEDIN = "https://www.linkedin.com/in/georgios-nikolaos-karmis-a455b422/"
 UPWORK = "https://www.upwork.com/freelancers/~0101aa20fcf1b1630d"
 PLAY_CYCLES = "https://play.google.com/store/apps/details?id=app.cycles.tracker"
+PLAY_PROTOCOLFLOW = "https://play.google.com/store/apps/details?id=app.protocolflow.calc"
+PLAY_COMPPOSE = "https://play.google.com/store/apps/details?id=com.comppose.app"
 
 
 def blocks(html):
@@ -75,6 +77,10 @@ def jsonld(lang, p):
          "sameAs": [LINKEDIN, UPWORK]},
         {"@type": "SoftwareApplication", "@id": SITE + "/#cycles", "name": "Cycles", "applicationCategory": "HealthApplication",
          "operatingSystem": "Android", "url": PLAY_CYCLES, "author": {"@id": person}},
+        {"@type": "SoftwareApplication", "@id": SITE + "/#protocolflow", "name": "Protocol Flow", "applicationCategory": "HealthApplication",
+         "operatingSystem": "Android", "url": PLAY_PROTOCOLFLOW, "author": {"@id": person}},
+        {"@type": "SoftwareApplication", "@id": SITE + "/#comppose", "name": "Comp-pose", "applicationCategory": "PhotographyApplication",
+         "operatingSystem": "Android", "url": PLAY_COMPPOSE, "sameAs": SITE + "/comp-pose/", "author": {"@id": person}},
     ]
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":"))
 
