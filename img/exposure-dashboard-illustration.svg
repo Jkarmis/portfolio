@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-label="Exposure dashboard with sample data">
+<rect width="1200" height="640" fill="#ffffff"/>
+<rect x="0" y="0" width="1200" height="64" fill="#0b1f3a"/>
+<text x="40" y="41" font-family="Georgia, 'Source Serif 4', serif" font-size="26" font-weight="600" fill="#ffffff">Exposure monitor</text>
+<rect x="820" y="18" width="340" height="30" rx="15" fill="#ffffff" fill-opacity=".14"/><text x="990" y="39" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#ffffff" text-anchor="middle">Sample data · refreshes every minute</text>
+<rect x="40" y="88" width="360" height="104" rx="6" fill="#f2f4f8" stroke="#ccd4e2"/>
+<text x="64" y="124" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" fill="#4a5870">Hedged</text>
+<text x="64" y="170" font-family="Georgia, 'Source Serif 4', serif" font-size="42" font-weight="600" fill="#0b1f3a">96.9%</text>
+<rect x="420" y="88" width="360" height="104" rx="6" fill="#f2f4f8" stroke="#ccd4e2"/>
+<text x="444" y="124" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" fill="#4a5870">Largest gap</text>
+<text x="444" y="170" font-family="Georgia, 'Source Serif 4', serif" font-size="42" font-weight="600" fill="#0b1f3a">0.6 lots</text>
+<rect x="800" y="88" width="360" height="104" rx="6" fill="#fdf0dc" stroke="#ccd4e2"/>
+<text x="824" y="124" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" fill="#4a5870">Open alerts</text>
+<text x="824" y="170" font-family="Georgia, 'Source Serif 4', serif" font-size="42" font-weight="600" fill="#b45309">2</text>
+<text x="40" y="236" font-family="Georgia, 'Source Serif 4', serif" font-size="22" font-weight="600" fill="#0b1f3a">Net position by instrument (lots)</text>
+<rect x="40" y="252" width="14" height="14" fill="#1647d0"/><text x="62" y="264" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870">Client side</text>
+<rect x="170" y="252" width="14" height="14" fill="#0b1f3a" fill-opacity=".55"/><text x="192" y="264" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870">Hedge</text>
+<text x="40" y="314" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0b1f3a">EURUSD</text>
+<rect x="150" y="292" width="400" height="20" rx="2" fill="#1647d0"/>
+<text x="560" y="308" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870">12.4</text>
+<rect x="150" y="318" width="400" height="20" rx="2" fill="#0b1f3a" fill-opacity=".55"/>
+<text x="560" y="334" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870">12.4</text>
+<text x="40" y="378" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0b1f3a">GBPUSD</text>
+<rect x="150" y="356" width="261" height="20" rx="2" fill="#1647d0"/>
+<text x="421" y="372" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870">8.1</text>
+<rect x="150" y="382" width="261" height="20" rx="2" fill="#0b1f3a" fill-opacity=".55"/>
+<text x="421" y="398" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870">8.1</text>
+<text x="40" y="442" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0b1f3a">USDJPY</text>
+<rect x="150" y="420" width="181" height="20" rx="2" fill="#1647d0"/>
+<text x="341" y="436" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870">5.6</text>
+<rect x="150" y="446" width="161" height="20" rx="2" fill="#0b1f3a" fill-opacity=".55"/>
+<text x="321" y="462" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870">5.0</text>
+<text x="40" y="506" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0b1f3a">XAUUSD</text>
+<rect x="150" y="484" width="103" height="20" rx="2" fill="#1647d0"/>
+<text x="263" y="500" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870">3.2</text>
+<rect x="150" y="510" width="103" height="20" rx="2" fill="#0b1f3a" fill-opacity=".55"/>
+<text x="263" y="526" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870">3.2</text>
+<text x="40" y="570" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0b1f3a">US500</text>
+<rect x="150" y="548" width="290" height="20" rx="2" fill="#1647d0"/>
+<text x="450" y="564" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870">9.0</text>
+<rect x="150" y="574" width="271" height="20" rx="2" fill="#0b1f3a" fill-opacity=".55"/>
+<text x="431" y="590" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870">8.4</text>
+<text x="750" y="236" font-family="Georgia, 'Source Serif 4', serif" font-size="22" font-weight="600" fill="#0b1f3a">Differences</text>
+<rect x="750" y="252" width="410" height="348" rx="6" fill="#ffffff" stroke="#ccd4e2"/>
+<text x="772" y="286" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870">Instrument</text><text x="990" y="286" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870" text-anchor="end">Gap</text><text x="1138" y="286" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" fill="#4a5870" text-anchor="end">Status</text>
+<line x1="750" y1="300" x2="1160" y2="300" stroke="#ccd4e2"/>
+<text x="772" y="338" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="500" fill="#0b1f3a">EURUSD</text>
+<text x="990" y="338" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" fill="#0b1f3a" text-anchor="end">0.0</text>
+<rect x="1040" y="316" width="98" height="30" rx="15" fill="#e4f4ee"/><text x="1089" y="337" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0b7a55" text-anchor="middle">Matched</text>
+<line x1="750" y1="360" x2="1160" y2="360" stroke="#ccd4e2"/>
+<text x="772" y="398" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="500" fill="#0b1f3a">GBPUSD</text>
+<text x="990" y="398" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" fill="#0b1f3a" text-anchor="end">0.0</text>
+<rect x="1040" y="376" width="98" height="30" rx="15" fill="#e4f4ee"/><text x="1089" y="397" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0b7a55" text-anchor="middle">Matched</text>
+<line x1="750" y1="420" x2="1160" y2="420" stroke="#ccd4e2"/>
+<text x="772" y="458" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="500" fill="#0b1f3a">USDJPY</text>
+<text x="990" y="458" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" fill="#0b1f3a" text-anchor="end">0.6</text>
+<rect x="1040" y="436" width="98" height="30" rx="15" fill="#fdf0dc"/><text x="1089" y="457" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#b45309" text-anchor="middle">Review</text>
+<line x1="750" y1="480" x2="1160" y2="480" stroke="#ccd4e2"/>
+<text x="772" y="518" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="500" fill="#0b1f3a">XAUUSD</text>
+<text x="990" y="518" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" fill="#0b1f3a" text-anchor="end">0.0</text>
+<rect x="1040" y="496" width="98" height="30" rx="15" fill="#e4f4ee"/><text x="1089" y="517" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0b7a55" text-anchor="middle">Matched</text>
+<line x1="750" y1="540" x2="1160" y2="540" stroke="#ccd4e2"/>
+<text x="772" y="578" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="500" fill="#0b1f3a">US500</text>
+<text x="990" y="578" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" fill="#0b1f3a" text-anchor="end">0.6</text>
+<rect x="1040" y="556" width="98" height="30" rx="15" fill="#fdf0dc"/><text x="1089" y="577" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#b45309" text-anchor="middle">Review</text>
+</svg>

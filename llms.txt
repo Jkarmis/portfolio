@@ -29,6 +29,7 @@ Key facts:
 - Protocol Flow: Android app that works out syringe volumes from the protocol entered. [Google Play](https://play.google.com/store/apps/details?id=app.protocolflow.calc)
 - Dating Revealed companion: Greek-language web app that answers questions from the content of the author's own book
 - MyBrokers: Flask dashboard that brings Interactive Brokers, Trading212 and Freedom24 accounts into one view
+- Exposure monitoring dashboard: Python dashboard with a web view and an Android companion app that compares client-side and hedge positions per instrument and flags gaps above a limit (the site shows an illustration with sample data)
 - Also: a reinforcement-learning trading agent, a lead finder, and a statistics collector for Greek real estate listings
 
 ## Profiles

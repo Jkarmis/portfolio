@@ -65,7 +65,7 @@ def jsonld(lang, p):
          "address": {"@type": "PostalAddress", "addressLocality": "Athens", "addressCountry": "GR"},
          "knowsLanguage": ["en", "es", "el"],
          "knowsAbout": ["Mobile app development", "Flutter", "React Native", "Android", "iOS", "Python", "Backend development",
-                        "REST APIs", "SQL", "Report automation", "Data reconciliation", "Web scraping", "Algorithmic trading research"],
+                        "REST APIs", "SQL", "Report automation", "Dashboards and monitoring", "Data reconciliation", "Web scraping", "Algorithmic trading research"],
          "sameAs": [LINKEDIN, UPWORK]},
         {"@type": "ProfessionalService", "@id": SITE + "/#service", "name": "Jorge Karmis, freelance software development",
          "url": SITE + "/", "image": SITE + "/og-image.png", "description": p["desc"],
