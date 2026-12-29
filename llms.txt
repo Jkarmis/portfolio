@@ -1,0 +1,40 @@
+# Jorge Karmis
+
+> Freelance mobile app and backend developer based in Athens, Greece. Builds Android and iOS apps (Flutter, React Native) with the backends, databases and automation behind them, for small teams and solo founders. Over 25 years of experience as a software engineer, with a background in brokerage support and trading operations. Works in English, Spanish and Greek. Open for freelance work.
+
+Key facts:
+- Location: Athens, Greece (remote work worldwide)
+- Rate: $35 to $150 per hour, depending on the project
+- Languages: English, Spanish, Greek
+- Contact: see the contact section of the site, or book a 15 or 30 minute call at https://cal.com/jorge-nicolas-karmis-p36xea
+
+## Site
+- [Portfolio in English](https://jkadeveloper.com/): services, selected projects, about, skills, how to work together
+- [Portafolio en español](https://jkadeveloper.com/es/): the same content in Spanish
+- [Χαρτοφυλάκιο στα ελληνικά](https://jkadeveloper.com/el/): the same content in Greek
+
+## Services
+- Mobile apps for Android and iOS: Flutter or React Native, connected to a backend, taken to Google Play and the App Store
+- Backends, databases and websites: database design, APIs and a web app on top
+- Report automation: daily and monthly reports from databases, spreadsheets and APIs
+- Data matching and checks: compare two data sources, flag and explain the differences
+- Trading research: backtests, strategy prototypes and portfolio tools in Python
+- Scraping and lead tools: public listing and business data collected into clean tables
+
+## Selected projects
+- Comp-pose: camera app for photographers (React Native, Android and iOS) with composition guides over the live view, 148 poses as drawn diagrams and a shoot worksheet. [Page](https://jkadeveloper.com/comp-pose/)
+- Cycles: Android app that helps a partner log cycle dates, see estimated phases and set reminders, with no account required. [Google Play](https://play.google.com/store/apps/details?id=app.cycles.tracker)
+- Hellas: web platform for property investors and agents in Greece with explainable deal scores, price history and a map of all 13 regions (FastAPI, PostgreSQL, Next.js). A working pilot with synthetic demo data.
+- The Tango Book app: Android companion app for a tango book, with chapters, drawings by topic and step-by-step movement animations
+- Protocol Flow: Android app that works out syringe volumes from the protocol entered
+- Dating Revealed companion: Greek-language web app that answers questions from the content of the author's own book
+- MyBrokers: Flask dashboard that brings Interactive Brokers, Trading212 and Freedom24 accounts into one view
+- Also: a reinforcement-learning trading agent, a lead finder, and a statistics collector for Greek real estate listings
+
+## Profiles
+- [LinkedIn](https://www.linkedin.com/in/georgios-nikolaos-karmis-a455b422/)
+- [Upwork](https://www.upwork.com/freelancers/~0101aa20fcf1b1630d)
+
+## Optional
+- [Comp-pose privacy policy](https://jkadeveloper.com/comp-pose/privacy.html)
+- [Comp-pose terms of use](https://jkadeveloper.com/comp-pose/terms.html)
